@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:5173",
+      "localStorage": [
+        {
+          "name": "userEmail",
+          "value": "hr@test.com"
+        },
+        {
+          "name": "loggedIn",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}
